@@ -1,69 +1,62 @@
 ---
-generated_at: 2026-11-30T05:48:27.069Z
-repo_revision: "c58cef5"
-period: 2026-11-30
+generated_at: 2026-12-01T12:24:28.705Z
+repo_revision: "b287c75"
+period: 2026-12-01
 agent: orchestrator
 inputs:
   - scripts/dashboard-generator.mjs
   - docs/planning/handoff-ledger.json
 owner: "@orchestrator"
 decision_level: info
-evidence_run_id: planning-evidence-20261130T054827069Z
 ---
 
-# Agent Health Dashboard (as of 2026-11-30)
+# Agent Health Dashboard (as of 2026-12-01)
 
 > ⚠️ 本 Dashboard 由 `scripts/dashboard-generator.mjs` 自动生成。
 > 状态为自动化推断，需 orchestrator 审查后确认。
-
-## Planning Evidence
-
-| Issue Source | Open | Closed | Total | Required Handoffs |
-| --- | ---: | ---: | ---: | --- |
-| authenticated | 70 | 30 | 100 | 0/2 consumed |
 
 ## Execution Health
 
 | Agent | Cadence | Specialist Report | Last Run | Latest Template | Status | Age |
 | --- | --- | --- | --- | --- | --- | --- |
-| @orchestrator | weekly | docs/planning/weekly-digest.md | 2026-10-01 | — | 🔴 overdue | 60d |
-| @product | weekly | docs/research/competitor-updates-2026-W40.md | 2026-10-01 | — | 🔴 overdue | 60d |
-| @quality | daily | docs/reviews/quality-gate-release-2026-10-01.md | 2026-10-01 | docs/reviews/quality-gate-2026-07-06.md (2026-07-06) | 🔴 overdue | 60d |
-| @builder | ad-hoc | docs/reviews/review-fixes-builder-evidence-2026-10-01.md | 2026-10-01 | — | 🟢 ok | 60d |
-| @docs | daily | docs/reviews/documentation-audit-2026-10-01.md | 2026-10-01 | docs/reviews/documentation-audit-2026-07-06.md (2026-07-06) | 🔴 overdue | 60d |
+| @orchestrator | weekly | docs/planning/weekly-digest.md | 2026-10-01 | — | 🔴 overdue | 61d |
+| @product | weekly | docs/research/competitor-updates-2026-W40.md | 2026-10-01 | — | 🔴 overdue | 61d |
+| @quality | daily | docs/reviews/quality-gate-release-2026-10-01.md | 2026-10-01 | docs/reviews/quality-gate-2026-07-06.md (2026-07-06) | 🔴 overdue | 61d |
+| @builder | ad-hoc | docs/reviews/review-fixes-builder-evidence-2026-10-01.md | 2026-10-01 | — | 🟢 ok | 61d |
+| @docs | daily | docs/reviews/documentation-audit-2026-10-01.md | 2026-10-01 | docs/reviews/documentation-audit-2026-07-06.md (2026-07-06) | 🔴 overdue | 61d |
 
 ## Data Flow Health
 
 | Flow | Issue | Severity |
 | --- | --- | --- |
-| product → orchestrator<br/>*competitor signals and priority recommendations (HOC-N1)* | product specialist evidence is 1437.8h old (SLA: 48h) | 🔴 error |
-| builder → quality<br/>*implementation evidence and test results (HOC-N2)* | quality specialist evidence is 1431.7h old (SLA: 24h) | 🟡 warning |
-| quality → orchestrator<br/>*gate pass/block and release readiness (HOC-N3)* | quality specialist evidence is 1431.7h old (SLA: 24h) | 🔴 error |
+| product → orchestrator<br/>*competitor signals and priority recommendations (HOC-N1)* | product specialist evidence is 1468.4h old (SLA: 48h) | 🔴 error |
+| builder → quality<br/>*implementation evidence and test results (HOC-N2)* | quality specialist evidence is 1462.3h old (SLA: 24h) | 🟡 warning |
+| quality → orchestrator<br/>*gate pass/block and release readiness (HOC-N3)* | quality specialist evidence is 1462.3h old (SLA: 24h) | 🔴 error |
 
 ## SLA Compliance
 
 | Agent | SLA | Max Latency | Current | Status |
 | --- | --- | --- | --- | --- |
-| @orchestrator | 周一 00:00 UTC | 2d | 60d | ❌ breach |
-| @product | 周一 00:00 UTC | 2d | 60d | ❌ breach |
-| @quality | 每日 00:00 UTC | 1d | 60d | ❌ breach |
-| @docs | 每日 00:00 UTC | 2d | 60d | ❌ breach |
+| @orchestrator | 周一 00:00 UTC | 2d | 61d | ❌ breach |
+| @product | 周一 00:00 UTC | 2d | 61d | ❌ breach |
+| @quality | 每日 00:00 UTC | 1d | 61d | ❌ breach |
+| @docs | 每日 00:00 UTC | 2d | 61d | ❌ breach |
 
 > ℹ️ ad-hoc agent (builder) 无固定 SLA。
 
 ## Action Items
 
-- [ ] **@orchestrator**: 报告逾期 60 天 → 手动触发或检查 cron
-- [ ] **@product**: 报告逾期 60 天 → 手动触发或检查 cron
-- [ ] **@quality**: 报告逾期 60 天 → 手动触发或检查 cron
-- [ ] **@docs**: 报告逾期 60 天 → 手动触发或检查 cron
-- [ ] **product → orchestrator**: product specialist evidence is 1437.8h old (SLA: 48h) → 检查 handoff 时序
-- [ ] **builder → quality**: quality specialist evidence is 1431.7h old (SLA: 24h) → 检查 handoff 时序
-- [ ] **quality → orchestrator**: quality specialist evidence is 1431.7h old (SLA: 24h) → 检查 handoff 时序
+- [ ] **@orchestrator**: 报告逾期 61 天 → 手动触发或检查 cron
+- [ ] **@product**: 报告逾期 61 天 → 手动触发或检查 cron
+- [ ] **@quality**: 报告逾期 61 天 → 手动触发或检查 cron
+- [ ] **@docs**: 报告逾期 61 天 → 手动触发或检查 cron
+- [ ] **product → orchestrator**: product specialist evidence is 1468.4h old (SLA: 48h) → 检查 handoff 时序
+- [ ] **builder → quality**: quality specialist evidence is 1462.3h old (SLA: 24h) → 检查 handoff 时序
+- [ ] **quality → orchestrator**: quality specialist evidence is 1462.3h old (SLA: 24h) → 检查 handoff 时序
 
 ## Summary
 
 - **健康 agent**: 1/5
 - **问题 agent**: 4/5
 - **数据流异常**: 3
-- **生成时间**: 2026-11-30T05:48:27.069Z
+- **生成时间**: 2026-12-01T12:24:28.705Z
