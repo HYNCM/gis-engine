@@ -1,15 +1,15 @@
 ---
 agent: orchestrator
 period: issue-snapshot
-generated_at: 2026-11-30T05:48:27.069Z
-repo_revision: "c58cef5"
+generated_at: 2026-12-01T15:04:13.449Z
+repo_revision: "b45a5c0"
 inputs:
   - GitHub Issues API
 owner: "@orchestrator"
 decision_level: info
 issue_source: authenticated
-source_updated_at: 2026-11-29T20:15:54Z
-evidence_run_id: planning-evidence-20261130T054827069Z
+source_updated_at: 2026-12-01T01:37:41Z
+evidence_run_id: planning-evidence-20261201T150413449Z
 ---
 
 # GitHub Issues Planning Snapshot
@@ -26,6 +26,8 @@ evidence_run_id: planning-evidence-20261130T054827069Z
 
 | Issue | State | Title | Labels | Assignees | Milestone | Updated |
 | --- | --- | --- | --- | --- | --- | --- |
+| #197 | OPEN | [Agent Escalation: Agent Weekly Cadence run 46361897978](https://github.com/HYNCM/gis-engine/issues/197) | agent-escalation, automation | - | - | 2026-12-01T01:37:37Z |
+| #196 | OPEN | [Agent Escalation: Agent Daily Cadence run 46353969492](https://github.com/HYNCM/gis-engine/issues/196) | agent-escalation, automation | - | - | 2026-12-01T01:37:31Z |
 | #195 | OPEN | [Agent Escalation: Agent Daily Cadence run 46222804991](https://github.com/HYNCM/gis-engine/issues/195) | agent-escalation, automation | - | - | 2026-11-29T20:15:44Z |
 | #194 | OPEN | [Agent Escalation: Agent Daily Cadence run 46110226856](https://github.com/HYNCM/gis-engine/issues/194) | agent-escalation, automation | - | - | 2026-11-28T19:49:29Z |
 | #193 | OPEN | [Agent Escalation: Agent Daily Cadence run 45945854631](https://github.com/HYNCM/gis-engine/issues/193) | agent-escalation, automation | - | - | 2026-11-27T20:58:05Z |
@@ -58,7 +60,7 @@ evidence_run_id: planning-evidence-20261130T054827069Z
 | #165 | OPEN | [Agent Escalation: Agent Daily Cadence run 41576059329](https://github.com/HYNCM/gis-engine/issues/165) | agent-escalation, automation | - | - | 2026-11-03T23:05:39Z |
 | #164 | OPEN | [Agent Escalation: Agent Weekly Cadence run 41385802300](https://github.com/HYNCM/gis-engine/issues/164) | agent-escalation, automation | - | - | 2026-11-08T21:53:42Z |
 | #163 | OPEN | [Agent Escalation: Agent Daily Cadence run 41379754240](https://github.com/HYNCM/gis-engine/issues/163) | agent-escalation, automation | - | - | 2026-11-03T00:49:03Z |
-| #162 | OPEN | [Agent Escalation: Agent Monthly Cadence run 41275448403](https://github.com/HYNCM/gis-engine/issues/162) | agent-escalation, automation | - | - | 2026-11-29T20:15:54Z |
+| #162 | OPEN | [Agent Escalation: Agent Monthly Cadence run 41275448403](https://github.com/HYNCM/gis-engine/issues/162) | agent-escalation, automation | - | - | 2026-12-01T01:37:41Z |
 | #161 | OPEN | [Agent Escalation: Agent Daily Cadence run 41266181095](https://github.com/HYNCM/gis-engine/issues/161) | agent-escalation, automation | - | - | 2026-11-01T21:54:45Z |
 | #160 | OPEN | [Agent Escalation: Agent Daily Cadence run 41161606376](https://github.com/HYNCM/gis-engine/issues/160) | agent-escalation, automation | - | - | 2026-10-31T21:16:26Z |
 | #159 | OPEN | [Agent Escalation: Agent Daily Cadence run 40994958799](https://github.com/HYNCM/gis-engine/issues/159) | agent-escalation, automation | - | - | 2026-10-30T22:07:53Z |
@@ -124,5 +126,3 @@ evidence_run_id: planning-evidence-20261130T054827069Z
 | #92 | CLOSED | [Agent Escalation: Agent Daily Cadence run 34299980986](https://github.com/HYNCM/gis-engine/issues/92) | agent-escalation, automation | - | - | 2026-10-01T12:12:27Z |
 | #91 | CLOSED | [Agent Escalation: Agent Daily Cadence run 34176840437](https://github.com/HYNCM/gis-engine/issues/91) | agent-escalation, automation | - | - | 2026-10-01T12:12:24Z |
 | #90 | OPEN | [Agent Escalation: Agent Weekly Cadence run 34076351855](https://github.com/HYNCM/gis-engine/issues/90) | agent-escalation, automation | - | - | 2026-09-13T20:38:23Z |
-| #89 | OPEN | [Agent Escalation: Agent Daily Cadence run 34072710746](https://github.com/HYNCM/gis-engine/issues/89) | agent-escalation, automation | - | - | 2026-09-07T21:25:47Z |
-| #88 | OPEN | [Agent Escalation: Agent Daily Cadence run 34003717254](https://github.com/HYNCM/gis-engine/issues/88) | agent-escalation, automation | - | - | 2026-09-06T20:18:28Z |
