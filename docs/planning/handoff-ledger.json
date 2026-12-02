@@ -1,14 +1,9 @@
 {
-  "generated_at": "2026-12-01T15:04:13.449Z",
-  "repo_revision": "b45a5c0",
+  "generated_at": "2026-12-02T18:37:16.806Z",
+  "repo_revision": "c3d1015",
   "source": "scripts/handoff-ledger.mjs",
-  "evidence_run_id": "planning-evidence-20261201T150413449Z",
-  "issue_snapshot": {
-    "source": "authenticated",
-    "open": 70,
-    "closed": 30,
-    "total": 100
-  },
+  "evidence_run_id": null,
+  "issue_snapshot": null,
   "flows": [
     {
       "id": "HOC-N1",
@@ -19,7 +14,7 @@
       "status": "invalid-upstream",
       "severity": "error",
       "code": "EVIDENCE.SPECIALIST_STALE",
-      "note": "product specialist evidence is 1471.1h old (SLA: 48h)",
+      "note": "product specialist evidence is 1498.6h old (SLA: 48h)",
       "action": "@product must refresh specialist evidence before the SLA or handoff can pass",
       "upstream": {
         "path": "docs/research/competitor-updates-2026-W40.md",
@@ -43,7 +38,7 @@
       "status": "pending",
       "severity": "warning",
       "code": "EVIDENCE.SPECIALIST_STALE",
-      "note": "quality specialist evidence is 1465.0h old (SLA: 24h)",
+      "note": "quality specialist evidence is 1492.5h old (SLA: 24h)",
       "action": "@quality must refresh specialist evidence before the SLA or handoff can pass",
       "upstream": {
         "path": "docs/reviews/review-fixes-builder-evidence-2026-10-01.md",
@@ -71,7 +66,7 @@
       "status": "invalid-upstream",
       "severity": "error",
       "code": "EVIDENCE.SPECIALIST_STALE",
-      "note": "quality specialist evidence is 1465.0h old (SLA: 24h)",
+      "note": "quality specialist evidence is 1492.5h old (SLA: 24h)",
       "action": "@quality must refresh specialist evidence before the SLA or handoff can pass",
       "upstream": {
         "path": "docs/reviews/quality-gate-release-2026-10-01.md",
